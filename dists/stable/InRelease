@@ -1,0 +1,28 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: XEROS
+Label: XEROS
+Suite: stable
+Codename: stable
+Architectures: aarch64
+Components: main
+Description: XEROS packages for Termux ARM64
+Date: Sun, 06 Dec 2026 00:31:56 +0000
+SHA256:
+ e84d35d55caff2c9c5e6dd6c4cf676ae09589a799599c908a62a375ccc0e5bb5 526 main/binary-aarch64/Packages
+ 2f13e4893e7debcf762af2245878b493efddc9ac136911e1335b17517db3f444 391 main/binary-aarch64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQHPBAEBCAA5FiEEnLSWhml1ApW7vyYp1n5uQonjUXkFAmsUrQ4bFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMywyAAoJENZ+bkKJ41F5XkwL/3TmpOjoKDGHcqjGjHTC
+St7D2h3Xg2p7IdCBwtSXKJ8xCWM9fD18JPXbY5K4whhsqOVJwh+x4NGQmudzekMU
+iIyFmCXILyqR4I7sgSxNy7gw87SdFeQvcenxMQPHf5mobvcptsVI1GHjZDKjA4nG
+gTzNRNIOIce3ATGG9iI8TVk6R8ko2Oc11NipSyg4RbyS4khjtx6qB4Vihv8tZnwo
+OW3JqrjhB42vAKK6yd+n8Pf5mZU3q9hxfJ4BoE0agajscSRHk50nBDkdoe/8ztEq
+l5ob8pY8OWUVJSG2C7Jna8AAWIOm8F9qujhKTfJ+0Zz0rD6zwtSJYxKjJUuDxr8e
+MzcH9B5mFtcuYlhdsST2ytmq5Bpl23GvE15igoKjEe6qza5e7/qQSexCtKw/2dhi
+SKTPrf5R+vaZdmR4FQWq/lkgR47moK2NH5TcCpYGsKDE9VLtR1NuSwwPsSO9A7cb
+KBug4jzsOAmSmaMPIp7bJtBsHutWHhIv9wzPOBculpKxOQ==
+=Jb91
+-----END PGP SIGNATURE-----
