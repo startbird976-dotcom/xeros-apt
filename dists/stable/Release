@@ -5,7 +5,7 @@ Codename: stable
 Architectures: aarch64
 Components: main
 Description: XEROS packages for Termux ARM64
-Date: Sun, 06 Dec 2026 00:31:56 +0000
+Date: Sun, 06 Dec 2026 01:56:31 +0000
 SHA256:
- e84d35d55caff2c9c5e6dd6c4cf676ae09589a799599c908a62a375ccc0e5bb5 526 main/binary-aarch64/Packages
- 2f13e4893e7debcf762af2245878b493efddc9ac136911e1335b17517db3f444 391 main/binary-aarch64/Packages.gz
+ 24ea81525903953c3cc131629e8bd2958a8c32988e98e1cf4087c53e92ad845b 466 main/binary-aarch64/Packages
+ 8df56b16a6c903037de49b1a74f7daa760932f8dbc2c9660547b70fbf7708f2d 367 main/binary-aarch64/Packages.gz
