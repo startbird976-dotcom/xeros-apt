@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14">
+<meta name="description" content="Dokumentasi resmi XEROS Programming Language: instalasi, quick start, sintaks, CLI, fitur, dan batas keamanan.">
+<meta name="author" content="Putra Bayu Pratama">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://startbird976-dotcom.github.io/xeros-apt/docs/">
+<title>Dokumentasi XEROS Programming Language</title>
+<style>
+:root{color-scheme:dark;--bg:#080b14;--panel:#101827;--line:rgba(148,163,184,.18);--text:#edf5ff;--muted:#a1b1c6;--cyan:#42e8f5;--violet:#a78bfa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 10% 0%,rgba(34,211,238,.12),transparent 35%),var(--bg);color:var(--text);font:16px/1.75 system-ui,sans-serif}
+a{color:var(--cyan)}.wrap{width:min(1050px,calc(100% - 30px));margin:auto;padding:30px 0}
+header,.box{background:linear-gradient(145deg,#111b2c,#0a101d);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15}
+h2{font-size:1.4rem;margin-top:34px;border-bottom:1px solid var(--line);padding-bottom:8px}
+h3{color:var(--cyan);margin-top:24px}
+p,li{color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:10px}
+nav a{border:1px solid var(--line);border-radius:20px;padding:5px 11px;text-decoration:none;font-size:.85rem}
+pre{background:#050912;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;color:#b9f7ff}
+code{font-family:ui-monospace,Consolas,monospace;color:#b9f7ff}
+.badge{color:#b9f7dc;border:1px solid rgba(74,222,128,.3);padding:3px 9px;border-radius:20px;font-size:.75rem}
+.warning{border-left:3px solid #f0b65b;padding:10px 14px;background:rgba(240,182,91,.07)}
+table{width:100%;border-collapse:collapse;display:block;overflow-x:auto}
+td,th{text-align:left;padding:10px;border-bottom:1px solid var(--line);min-width:130px}
+th{color:var(--cyan)}
+footer{color:#8292a8;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+<p><a href="../">← Kembali ke profil</a> · <a href="https://github.com/startbird976-dotcom/xeros">Source Code</a></p>
+<span class="badge">Dokumentasi publik</span>
+<h1>XEROS Programming Language</h1>
+<p>Dokumentasi penggunaan, sintaks, instalasi, CLI, dan batas kemampuan XEROS.</p>
+<p><strong>Dokumentasi untuk source release 0.3.2.</strong> Pengembangan 0.4.0 dijelaskan terpisah sebagai roadmap.</p>
+<nav>
+<a href="#overview">Overview</a><a href="#install">Instalasi</a><a href="#quickstart">Quick Start</a>
+<a href="#syntax">Sintaks</a><a href="#stdlib">Standard Library</a>
+<a href="#cli">CLI</a><a href="#security">Keamanan</a><a href="#roadmap">Roadmap</a>
+</nav>
+</header>
+
+<section class="box" id="overview">
+<h2>1. Tentang XEROS</h2>
+<p>XEROS adalah prototipe bahasa pemrograman eksperimental yang bersifat interpreted. Source release 0.3.2 menggunakan lexer C, runtime C++, dan launcher CLI Go.</p>
+<p>Tujuan pengembangannya adalah membangun bahasa dengan sintaks yang mudah dipelajari, runtime yang terstruktur, dan perangkat developer yang berkembang secara bertahap.</p>
+<table>
+<tr><th>Informasi</th><th>Keterangan</th></tr>
+<tr><td>Nama</td><td>XEROS Programming Language</td></tr>
+<tr><td>Versi source release yang didokumentasikan</td><td>0.3.2</td></tr>
+<tr><td>Jenis</td><td>Experimental interpreted language</td></tr>
+<tr><td>Lexer</td><td>C</td></tr>
+<tr><td>Runtime</td><td>C++</td></tr>
+<tr><td>CLI launcher</td><td>Go</td></tr>
+<tr><td>Repository</td><td><a href="https://github.com/startbird976-dotcom/xeros">GitHub / xeros</a></td></tr>
+</table>
+</section>
+
+<section class="box" id="install">
+<h2>2. Instalasi dan Persiapan</h2>
+<h3>Lingkungan Termux</h3>
+<p>Source release mendokumentasikan kebutuhan compiler C/C++, Go, dan Make. Pada Termux, paket yang diperlukan dapat dipasang melalui:</p>
+<pre><code>pkg update
+pkg install clang make golang git</code></pre>
+<h3>Debian, Kali Linux, atau Ubuntu</h3>
+<pre><code>sudo apt update
+sudo apt install build-essential make golang-go git</code></pre>
+<h3>Mengambil source code</h3>
+<pre><code>git clone https://github.com/startbird976-dotcom/xeros.git
+cd xeros</code></pre>
+<p>Pastikan kamu membaca README dan catatan rilis pada repository untuk menyesuaikan instruksi dengan versi source yang digunakan.</p>
+<h3>Membangun dari source</h3>
+<pre><code>make clean all</code></pre>
+<p>Perintah tersebut adalah perintah build yang dicantumkan pada dokumentasi source release 0.3.2. Jalankan hanya setelah memeriksa source dan dependensinya.</p>
+</section>
+
+<section class="box" id="quickstart">
+<h2>3. Quick Start — Program Pertama</h2>
+<p>Buat file bernama <code>hello.xrs</code> menggunakan editor teks, lalu isi dengan:</p>
+<pre><code>@terminal;
+
+banner: "HELLO FROM XEROS";
+say: "Hello, World!";
+
+let: $name = "Nathan";
+say: $name;</code></pre>
+<p>Contoh ini memperlihatkan deklarasi modul, banner terminal, output teks, variabel, dan penggunaan variabel dalam output. Pastikan contoh sesuai dengan versi source yang sedang digunakan.</p>
+<h3>Menjalankan file</h3>
+<pre><code>xeros run hello.xrs</code></pre>
+<p>Alternatif pemanggilan file:</p>
+<pre><code>xeros hello.xrs</code></pre>
+</section>
+
+<section class="box" id="syntax">
+<h2>4. Referensi Sintaks</h2>
+<h3>4.1 Deklarasi modul</h3>
+<pre><code>@math;
+@string;
+@terminal;</code></pre>
+<p>Modul dideklarasikan di dalam source dengan nama yang diawali simbol <code>@</code> dan diakhiri titik koma.</p>
+
+<h3>4.2 Variabel</h3>
+<pre><code>let: $name = "XEROS";
+let: $number = 40;
+
+set: $number = $number + 2;
+
+say: $name;
+say: $number;</code></pre>
+<p><code>let:</code> membuat variabel. <code>set:</code> memperbarui variabel yang sudah ada. Pada versi yang didokumentasikan, variabel tidak dapat diubah menjadi tipe berbeda.</p>
+
+<h3>4.3 Output</h3>
+<pre><code>say: "Hello";
+say: 123;
+say: $name;</code></pre>
+
+<h3>4.4 Operasi aritmetika</h3>
+<pre><code>calc: 10 + 5;
+calc: 20 - 3;
+calc: 4 * 5;
+calc: 20 / 4;
+calc: (10 + 20) * 5;</code></pre>
+<p>Operator aritmetika yang tercantum pada source release: penjumlahan, pengurangan, perkalian, dan pembagian. Pembagian dengan nol ditolak.</p>
+
+<h3>4.5 Komentar</h3>
+<pre><code>// Ini adalah komentar satu baris
+say: "XEROS";</code></pre>
+
+<h3>4.6 String</h3>
+<p>Escape string yang didokumentasikan meliputi:</p>
+<table>
+<tr><th>Escape</th><th>Arti</th></tr>
+<tr><td><code>\\</code></td><td>Backslash</td></tr>
+<tr><td><code>\"</code></td><td>Tanda kutip</td></tr>
+<tr><td><code>\n</code></td><td>Baris baru</td></tr>
+<tr><td><code>\r</code></td><td>Carriage return</td></tr>
+<tr><td><code>\t</code></td><td>Tab</td></tr>
+</table>
+</section>
+
+<section class="box" id="stdlib">
+<h2>5. Standard Library pada Source Release 0.3.2</h2>
+<p>Daftar berikut mengikuti README source release publik 0.3.2. Jangan menganggap API dari pengembangan lokal 0.4.0 tersedia pada paket publik sebelum dirilis.</p>
+<table>
+<tr><th>Modul</th><th>API</th><th>Keterangan</th></tr>
+<tr><td><code>@math</code></td><td><code>sqrt:</code>, <code>abs:</code>, <code>floor:</code>, <code>ceil:</code>, <code>round:</code></td><td>Operasi numerik dasar</td></tr>
+<tr><td><code>@string</code></td><td><code>upper:</code>, <code>lower:</code>, <code>len:</code></td><td>Transformasi dan panjang string</td></tr>
+<tr><td><code>@terminal</code></td><td><code>banner:</code></td><td>Banner terminal</td></tr>
+</table>
+<p>Modul inti yang tercantum dalam dokumentasi source: <code>@core</code>, <code>@math</code>, <code>@string</code>, dan <code>@terminal</code>.</p>
+<p>Catatan: <code>len:</code> mengukur panjang dalam byte UTF-8, bukan jumlah karakter Unicode.</p>
+</section>
+
+<section class="box" id="cli">
+<h2>6. CLI Reference</h2>
+<table>
+<tr><th>Perintah</th><th>Fungsi</th></tr>
+<tr><td><code>xeros --help</code></td><td>Menampilkan bantuan CLI</td></tr>
+<tr><td><code>xeros --version</code></td><td>Menampilkan versi CLI</td></tr>
+<tr><td><code>xeros file.xrs</code></td><td>Menjalankan file XEROS</td></tr>
+<tr><td><code>xeros run file.xrs</code></td><td>Menjalankan file secara eksplisit</td></tr>
+<tr><td><code>xeros check file.xrs</code></td><td>Memeriksa file dalam mode check yang tersedia</td></tr>
+</table>
+<p>Mode <code>check</code> pada source release 0.3.2 mem-parsing dan mengevaluasi subset bahasa yang tersedia sambil menekan output program. Mode tersebut bukan compiler terpisah atau pembuktian formal keamanan program.</p>
+</section>
+
+<section class="box" id="security">
+<h2>7. Model Keamanan dan Batasan</h2>
+<p>Source release 0.3.2 mencantumkan beberapa pembatasan input dan runtime:</p>
+<ul>
+<li>Ukuran source input maksimum 1 MiB.</li>
+<li>Jumlah token maksimum 100.000.</li>
+<li>Jumlah variabel maksimum 4.096.</li>
+<li>Ukuran string hasil decode maksimum 64 KiB.</li>
+<li>Nilai numerik diperiksa terhadap hasil non-finite dan pembagian dengan nol.</li>
+<li>Nama modul menggunakan allowlist.</li>
+<li>Runtime pada versi ini tidak menyediakan API shell, proses, file, atau jaringan.</li>
+</ul>
+<p class="warning">Penting: interpreter versi ini bukan sandbox. Program berjalan dengan hak akses sistem operasi milik proses yang menjalankannya. Jangan menjalankan file XEROS dari sumber yang tidak dipercaya.</p>
+<p>Pengujian dan compiler warning tidak membuktikan bahwa perangkat lunak bebas kerentanan. Source release ini tidak menyatakan telah menjalani audit keamanan independen.</p>
+</section>
+
+<section class="box" id="roadmap">
+<h2>8. Roadmap Pengembangan</h2>
+<p>Pengembangan XEROS 0.4.0 direncanakan mencakup beberapa area berikut. Daftar ini adalah arah pengembangan, bukan pernyataan bahwa seluruh fitur sudah dirilis.</p>
+<ul>
+<li>Penyempurnaan lexer, parser, AST, dan diagnostik.</li>
+<li>Pengembangan language core dan pemeriksaan tipe.</li>
+<li>Penguatan runtime safety dan validasi nilai.</li>
+<li>Pengembangan Standard Library dengan target minimal 50 modul yang benar-benar diimplementasikan.</li>
+<li>Penyempurnaan compiler, runtime, dan developer tooling.</li>
+<li>Dokumentasi API, changelog, dan proses rilis.</li>
+</ul>
+<p>Status implementasi terbaru harus mengikuti source code dan release notes resmi, bukan hanya daftar rencana.</p>
+</section>
+
+<section class="box">
+<h2>9. Kontribusi dan Transparansi</h2>
+<p>Founder & Lead Developer: Putra Bayu Pratama (Nathan / Lufis).</p>
+<p>AI Technical Contributor: ChatGPT (OpenAI), membantu analisis teknis, implementasi yang ditinjau, investigasi bug, dan dokumentasi.</p>
+<p>Kontribusi AI bukan pengganti review dan keputusan maintainer manusia. Perubahan perlu ditinjau sebelum masuk ke rilis publik.</p>
+<p><strong>Built in the Open. Proven by Evidence.</strong></p>
+</section>
+
+<section class="box">
+<h2>10. Repository dan Referensi</h2>
+<ul>
+<li><a href="https://github.com/startbird976-dotcom/xeros">XEROS Source Code</a></li>
+<li><a href="https://github.com/startbird976-dotcom/xeros/releases">XEROS Releases</a></li>
+<li><a href="https://github.com/startbird976-dotcom/xeros-apt">XEROS APT Repository</a></li>
+<li><a href="../">Profil Putra Bayu Pratama</a></li>
+</ul>
+</section>
+
+<footer>
+XEROS Documentation · Putra Bayu Pratama · Indonesia
+<br>Disiapkan 11 Desember 2026 · Perubahan publik mengikuti commit repository.
+</footer>
+</main>
+</body>
+</html>
