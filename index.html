@@ -3,303 +3,222 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080b14">
-<meta name="description" content="Putra Bayu Pratama, dikenal sebagai Nathan dan Lufis. Founder dan Lead Developer XEROS Programming Language dari Indonesia.">
-<meta name="author" content="Putra Bayu Pratama">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://startbird976-dotcom.github.io/xeros-apt/">
-<link rel="sitemap" type="application/xml" href="https://startbird976-dotcom.github.io/xeros-apt/sitemap.xml">
-<meta property="og:type" content="profile">
-<meta property="og:locale" content="id_ID">
-<meta property="og:title" content="Putra Bayu Pratama — Nathan | XEROS">
-<meta property="og:description" content="Profil pengembang XEROS Programming Language dari Indonesia.">
-<meta property="og:url" content="https://startbird976-dotcom.github.io/xeros-apt/">
-<meta property="og:image" content="https://files.catbox.moe/xsnhc0.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Putra Bayu Pratama — Nathan | XEROS">
-<meta name="twitter:description" content="Founder & Lead Developer of XEROS Programming Language.">
-<title>Putra Bayu Pratama — Nathan | XEROS Developer</title>
-
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Person",
-  "name":"Putra Bayu Pratama",
-  "alternateName":["Nathan","Lufis"],
-  "nationality":{"@type":"Country","name":"Indonesia"},
-  "url":"https://startbird976-dotcom.github.io/xeros-apt/",
-  "image":"https://files.catbox.moe/xsnhc0.png",
-  "jobTitle":"Founder and Lead Developer of XEROS",
-  "knowsAbout":[
-    "Software Development",
-    "Programming Languages",
-    "Computer Networking",
-    "Ethical Cybersecurity",
-    "Open Source Software"
-  ],
-  "sameAs":[
-    "https://github.com/startbird976-dotcom",
-    "https://www.tiktok.com/@nathan_1_6"
-  ]
-}
-</script>
-
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Dokumentasi teknis XEROS Programming Language.">
+<title>XEROS Documentation</title>
 <style>
-:root{
-  color-scheme:dark;
-  --bg:#080b14;
-  --panel:#101827;
-  --line:rgba(148,163,184,.17);
-  --text:#edf5ff;
-  --muted:#9aabc1;
-  --cyan:#42e8f5;
-  --violet:#a78bfa;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;
-  background:
-    radial-gradient(ellipse at 15% 0%,rgba(34,211,238,.13),transparent 38%),
-    radial-gradient(ellipse at 90% 15%,rgba(139,92,246,.16),transparent 34%),
-    var(--bg);
-  color:var(--text);
-  font-family:Inter,ui-sans-serif,system-ui,sans-serif;
-  line-height:1.7;
-}
-a{color:var(--cyan);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{width:min(1000px,calc(100% - 32px));margin:auto;padding:35px 0}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}
-.brand{font-weight:900;letter-spacing:.16em;color:var(--cyan);font-size:.82rem}
-.status{font-size:.72rem;color:#b9f7dc;border:1px solid rgba(74,222,128,.25);padding:5px 10px;border-radius:99px}
-.panel{
-  background:linear-gradient(145deg,rgba(17,27,44,.96),rgba(10,16,29,.96));
-  border:1px solid var(--line);
-  box-shadow:0 18px 55px rgba(0,0,0,.2);
-  border-radius:22px;
-  padding:25px;
-  margin-top:18px;
-}
-.hero{
-  display:grid;
-  grid-template-columns:145px 1fr;
-  gap:27px;
-  align-items:center;
-  padding:34px;
-  border-radius:28px;
-}
-.avatar{
-  width:145px;height:145px;object-fit:cover;
-  border-radius:25px;border:1px solid rgba(66,232,245,.5);
-}
-.eyebrow{color:var(--cyan);font-size:.75rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
-h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:9px 0}
-h2{font-size:1.2rem;margin:0 0 12px}
-h3{font-size:1rem;margin:18px 0 7px}
-.gradient{
-  background:linear-gradient(90deg,var(--cyan),var(--violet));
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.muted{color:var(--muted)}
-.chips,.nav{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}
-.chip,.nav a{
-  font-size:.78rem;color:#d4e4f6;
-  border:1px solid var(--line);border-radius:99px;
-  padding:6px 11px;background:rgba(255,255,255,.035);
-}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}
-.item{
-  padding:16px;border:1px solid var(--line);
-  border-radius:15px;background:rgba(255,255,255,.025);
-}
-.item strong{display:block;color:var(--cyan);margin-bottom:4px}
-.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:15px}
-.link{
-  display:flex;align-items:center;gap:13px;
-  padding:15px;border:1px solid var(--line);
-  border-radius:15px;background:rgba(255,255,255,.025);
-}
-.icon{
-  width:42px;height:42px;display:grid;place-items:center;
-  border-radius:12px;background:rgba(66,232,245,.09);
-  color:var(--cyan);font-weight:900;flex:none;
-}
-.link small{display:block;color:var(--muted)}
-code,pre{
-  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
-}
-pre{
-  overflow-x:auto;padding:16px;border-radius:13px;
-  background:#060a12;border:1px solid var(--line);
-  color:#b9f7ff;font-size:.85rem;
-}
-footer{text-align:center;color:#718198;font-size:.78rem;padding:25px 8px}
-@media(max-width:650px){
-  .hero{grid-template-columns:1fr;text-align:center;padding:25px 19px}
-  .avatar{margin:auto;width:118px;height:118px}
-  .chips{justify-content:center}
-  .grid,.links{grid-template-columns:1fr}
-  .panel{padding:20px}
-  .top{align-items:flex-start;flex-direction:column}
-}
+:root{--red:#c92820;--text:#252525;--muted:#666;--border:#e5e5e5;--soft:#f6f6f6;--sidebar:265px;--header:64px;--code:#1d2025}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);line-height:1.7;background:#fff}
+a{color:inherit;text-decoration:none}
+.header{height:var(--header);position:fixed;z-index:10;inset:0 0 auto;background:#fff;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 25px}
+.brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:850;letter-spacing:-.7px}
+.brand b{color:var(--red)}
+.logo{width:62px;height:40px;background:#000;border-radius:4px;overflow:hidden;display:grid;place-items:center}
+.logo img{width:100%;height:100%;object-fit:contain}
+.toplinks{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:650}
+.toplinks a:hover{color:var(--red)}
+.github{background:#222;color:white!important;padding:8px 14px;border-radius:4px}
+.menu{display:none;border:0;background:none;font-size:25px}
+.sidebar{position:fixed;top:var(--header);bottom:0;left:0;width:var(--sidebar);overflow:auto;background:#fafafa;border-right:1px solid var(--border);padding:22px 16px}
+.sidebar input{width:100%;padding:10px;border:1px solid #ddd;border-radius:4px;margin-bottom:16px}
+.group{font-size:10px;letter-spacing:1.2px;font-weight:800;color:#888;margin:20px 9px 7px;text-transform:uppercase}
+.sidebar a{display:block;padding:7px 10px;margin:2px 0;border-radius:4px;color:#555;font-size:13px}
+.sidebar a:hover,.sidebar a.active{background:#f8e9e8;color:var(--red)}
+.sidebar a.active{border-left:3px solid var(--red);font-weight:750}
+main{margin-left:var(--sidebar);padding-top:var(--header)}
+.hero{padding:70px 8%;background:#f7f7f7;border-bottom:1px solid var(--border)}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--red);text-transform:uppercase}
+.hero h1{font-size:clamp(38px,5vw,64px);line-height:1.12;letter-spacing:-2px;margin:14px 0}
+.hero h1 span{color:var(--red)}
+.hero p{max-width:650px;color:var(--muted);font-size:15px;margin-bottom:23px}
+.btn{display:inline-block;padding:10px 16px;border-radius:4px;font-size:13px;font-weight:750;margin-right:7px}
+.primary{background:var(--red);color:white}.secondary{border:1px solid #ccc;background:#fff}
+.content{max-width:1100px;padding:42px 8% 75px}
+section{margin-bottom:58px;scroll-margin-top:85px}
+h2{font-size:25px;line-height:1.3;border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:17px}
+h3{font-size:17px;margin:24px 0 8px}
+p{font-size:14px;color:#555;margin:10px 0}
+ul,ol{padding-left:23px;color:#555;font-size:14px;margin:12px 0}
+li{padding:3px 0}
+.inline{background:#f1f1f1;color:#a92720;padding:2px 5px;border-radius:3px;font-size:12px}
+pre{position:relative;overflow:auto;background:var(--code);color:#eee;padding:18px;margin:15px 0;border-radius:5px;font-size:12px;line-height:1.85}
+pre code{white-space:pre}
+.copy{position:absolute;right:8px;top:8px;background:#343941;color:#fff;border:1px solid #555;padding:4px 8px;border-radius:3px;font-size:10px}
+.info{padding:13px 16px;margin:16px 0;background:#faf3f2;border-left:4px solid var(--red);font-size:13px;color:#555}
+.warning{background:#fff8e8;border-color:#c48a19}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:20px 0}
+.card{border:1px solid var(--border);border-radius:5px;padding:17px}
+.card h3{margin:0 0 6px}.card p{font-size:12px;margin:0}
+.tablewrap{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f5f5f5}
+td{color:#555}
+.profile{display:flex;align-items:center;gap:20px;padding:20px;border:1px solid var(--border);border-radius:5px;margin-top:18px}
+.profile img{width:105px;height:105px;object-fit:cover;border-radius:4px}
+.profile h3{margin:0}.profile p{font-size:12px;margin:3px 0}
+.profile a,.resources strong{color:var(--red)}
+.resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.resources a{border:1px solid var(--border);border-radius:4px;padding:13px;font-size:13px}
+.resources strong{display:block}
+footer{background:#202020;color:#ccc;padding:30px 8%;font-size:12px}
+footer strong{color:#fff;font-size:16px}
+footer a{margin-right:16px}
+@media(max-width:850px){.toplinks{display:none}.menu{display:block}.sidebar{transform:translateX(-105%);transition:.25s;z-index:9;box-shadow:8px 0 25px #0001}.sidebar.open{transform:translateX(0)}main{margin-left:0}}
+@media(max-width:580px){.header{padding:0 14px}.hero{padding:52px 7%}.content{padding:32px 7% 60px}.cards,.resources{grid-template-columns:1fr}.profile{align-items:flex-start;flex-direction:column}.hero h1{letter-spacing:-1.3px}}
 </style>
 </head>
-
 <body>
-<main class="wrap">
-<header class="top">
-  <div class="brand">XEROS / DEVELOPER PROFILE</div>
-  <div class="status">● INDONESIA · OPEN DEVELOPMENT</div>
+<header class="header">
+<a class="brand" href="#top"><span class="logo"><img src="https://files.catbox.moe/8i4w0h.jpg" alt="XEROS logo"></span>XEROS<b>.</b></a>
+<nav class="toplinks"><a href="#overview">Documentation</a><a href="#quick-start">Quick Start</a><a href="#reference">Reference</a><a href="#roadmap">Roadmap</a><a class="github" href="https://github.com/startbird976-dotcom/xeros" target="_blank" rel="noopener">GitHub ↗</a></nav>
+<button class="menu" id="menu" aria-label="Open navigation">☰</button>
 </header>
-
-<section class="panel hero">
-  <img class="avatar" src="https://files.catbox.moe/xsnhc0.png" alt="Foto profil Putra Bayu Pratama" onerror="this.style.display='none'">
-  <div>
-    <div class="eyebrow">Founder · Developer · Technology Learner</div>
-    <h1>Putra Bayu <span class="gradient">Pratama.</span></h1>
-    <p class="muted"><strong>Known as Nathan / Lufis</strong></p>
-    <p class="muted">
-      Saya berasal dari Indonesia dan tertarik membangun teknologi,
-      mempelajari pemrograman, jaringan komputer, serta keamanan
-      siber yang etis. Saya mengembangkan proyek secara bertahap,
-      mendokumentasikan prosesnya, dan ingin berbagi pengetahuan
-      dengan komunitas.
-    </p>
-    <div class="chips">
-      <span class="chip">Indonesia</span>
-      <span class="chip">Software Development</span>
-      <span class="chip">Networking</span>
-      <span class="chip">Ethical Cybersecurity</span>
-      <span class="chip">Open Source</span>
-      <span class="chip">XEROS</span>
-    </div>
-  </div>
+<aside class="sidebar" id="sidebar">
+<input id="search" type="search" placeholder="Cari dokumentasi...">
+<div class="group">Introduction</div>
+<a class="active" href="#overview">Overview</a><a href="#about">Tentang XEROS</a><a href="#architecture">Arsitektur</a>
+<div class="group">Getting Started</div>
+<a href="#requirements">Persyaratan</a><a href="#installation">Instalasi</a><a href="#quick-start">Quick Start</a><a href="#first-program">Program Pertama</a>
+<div class="group">Language Reference</div>
+<a href="#modules">Module Declaration</a><a href="#variables">Variables</a><a href="#output">Output</a><a href="#arithmetic">Arithmetic</a><a href="#strings">Strings</a><a href="#comments">Comments</a>
+<div class="group">Standard Library</div>
+<a href="#stdlib">Overview</a><a href="#core">Core</a><a href="#math">Math</a><a href="#string">String</a><a href="#terminal">Terminal</a>
+<div class="group">CLI & Runtime</div>
+<a href="#cli">CLI Commands</a><a href="#check">Check Mode</a><a href="#runtime">Runtime</a><a href="#security">Security</a><a href="#limitations">Limitations</a>
+<div class="group">Project</div>
+<a href="#roadmap">Roadmap</a><a href="#contributing">Contribution</a><a href="#credits">Credits</a><a href="#resources">Resources</a>
+</aside>
+<main id="top">
+<div class="hero" id="overview">
+<div class="eyebrow">Official Technical Documentation</div>
+<h1>Programming with <span>XEROS.</span></h1>
+<p>Dokumentasi teknis XEROS Programming Language. Pelajari instalasi, sintaks, modul bawaan, CLI, runtime, dan model keamanan berdasarkan source release.</p>
+<a class="btn primary" href="#quick-start">Mulai Sekarang →</a><a class="btn secondary" href="https://github.com/startbird976-dotcom/xeros" target="_blank" rel="noopener">Source Code</a>
+</div>
+<div class="content">
+<section>
+<h2>Welcome to XEROS</h2>
+<p>XEROS adalah prototipe bahasa pemrograman interpreted yang dikembangkan secara independen. Project ini berfokus pada desain bahasa, runtime, command-line interface, dan pengembangan kemampuan secara bertahap.</p>
+<p>Dokumentasi ini mengikuti source release publik 0.3.2. Fitur yang belum masuk ke source release dijelaskan sebagai keterbatasan atau rencana pengembangan, bukan sebagai kemampuan yang sudah tersedia.</p>
+<div class="cards">
+<div class="card"><h3>Language Design</h3><p>Sintaks, deklarasi modul, variabel, ekspresi, dan output.</p></div>
+<div class="card"><h3>Runtime</h3><p>Runtime C++ untuk memproses subset bahasa yang diimplementasikan.</p></div>
+<div class="card"><h3>CLI</h3><p>Launcher Go untuk menjalankan dan memeriksa program XEROS.</p></div>
+<div class="card"><h3>Development</h3><p>Pengembangan language core dan runtime secara bertahap.</p></div>
+</div>
+<div class="info"><b>Dokumentasi versi:</b> Source release 0.3.2. Roadmap 0.4.0 dijelaskan terpisah.</div>
 </section>
-
-<nav class="panel nav" aria-label="Navigasi utama">
-  <a href="#about">Tentang Saya</a>
-  <a href="#work">Fokus</a>
-  <a href="#xeros">XEROS</a>
-  <a href="#community">Komunitas</a>
-  <a href="docs/">Dokumentasi</a>
-</nav>
-
-<section class="panel" id="about">
-  <h2>Tentang Saya</h2>
-  <p class="muted">
-    Nama saya Putra Bayu Pratama. Saya juga dikenal dengan nama
-    Nathan dan Lufis. Saya berasal dari Indonesia dan sedang
-    mengembangkan kemampuan di bidang teknologi melalui proses
-    belajar, eksperimen, dan pembuatan proyek.
-  </p>
-  <p class="muted">
-    Ketertarikan saya mencakup pengembangan perangkat lunak,
-    bahasa pemrograman, jaringan komputer, administrasi sistem,
-    dan cybersecurity etis. Saya percaya bahwa proyek yang baik
-    perlu dibangun secara bertahap, memiliki dokumentasi yang jelas,
-    serta menjelaskan kemampuan dan keterbatasannya secara jujur.
-  </p>
+<section id="about"><h2>1. About XEROS</h2>
+<p>XEROS merupakan experimental interpreted programming-language prototype. Versi source release yang didokumentasikan menggunakan lexer C, runtime C++, dan launcher CLI Go.</p>
+<div class="tablewrap"><table><tr><th>Informasi</th><th>Keterangan</th></tr><tr><td>Nama</td><td>XEROS Programming Language</td></tr><tr><td>Source release</td><td>0.3.2</td></tr><tr><td>Jenis</td><td>Experimental interpreted language</td></tr><tr><td>Lexer</td><td>C</td></tr><tr><td>Runtime</td><td>C++</td></tr><tr><td>CLI launcher</td><td>Go</td></tr><tr><td>Ekstensi</td><td><code>.xrs</code></td></tr><tr><td>Repository</td><td><a href="https://github.com/startbird976-dotcom/xeros">GitHub ↗</a></td></tr></table></div>
 </section>
+<section id="architecture"><h2>2. Architecture</h2><p>Source release XEROS menggunakan beberapa komponen dengan tanggung jawab berbeda.</p>
+<div class="cards"><div class="card"><h3>C Lexer</h3><p>Mengolah source code menjadi token.</p></div><div class="card"><h3>C++ Runtime</h3><p>Memproses dan menjalankan subset bahasa yang didukung.</p></div><div class="card"><h3>Go CLI Launcher</h3><p>Menyediakan antarmuka perintah.</p></div><div class="card"><h3>Build System</h3><p>Make digunakan dalam pembangunan source.</p></div></div>
+<pre><code>Source File (.xrs)
+       |
+       v
+    C Lexer
+       |
+       v
+ Token Processing
+       |
+       v
+  C++ Runtime
+       |
+       v
+ Program Output</code></pre>
+<p>Diagram ini menggambarkan komponen utama secara konseptual, bukan spesifikasi lengkap setiap tahap internal.</p></section>
+<section id="requirements"><h2>3. Requirements</h2><p>Lingkungan pengembangan membutuhkan compiler C/C++, Go toolchain, dan Make.</p>
+<div class="tablewrap"><table><tr><th>Komponen</th><th>Kebutuhan</th></tr><tr><td>C compiler</td><td>Clang atau GCC</td></tr><tr><td>C++ compiler</td><td>Dukungan C++17</td></tr><tr><td>Go</td><td>Go toolchain</td></tr><tr><td>Build system</td><td>GNU Make</td></tr><tr><td>Version control</td><td>Git</td></tr></table></div></section>
+<section id="installation"><h2>4. Installation</h2>
+<h3>4.1 Termux</h3><pre><code>pkg update
+pkg install clang make golang git</code></pre>
+<h3>4.2 Debian, Kali Linux, atau Ubuntu</h3><pre><code>sudo apt update
+sudo apt install build-essential make golang-go git</code></pre>
+<h3>4.3 Clone Repository</h3><pre><code>git clone https://github.com/startbird976-dotcom/xeros.git
+cd xeros</code></pre>
+<h3>4.4 Build dari Source</h3><pre><code>make clean all</code></pre>
+<h3>4.5 Install</h3><p>Untuk Termux:</p><pre><code>make install PREFIX="$PREFIX"</code></pre><p>Untuk Debian, Kali Linux, atau Ubuntu:</p><pre><code>sudo make install</code></pre>
+<div class="info warning">Periksa README dan source code versi yang digunakan sebelum menjalankan proses build atau install.</div></section>
+<section id="quick-start"><h2>5. Quick Start</h2><p>Buat file program dengan ekstensi <code>.xrs</code>.</p>
+<pre><code>@terminal;
 
-<section class="panel" id="work">
-  <h2>Bidang yang Saya Pelajari</h2>
-  <div class="grid">
-    <div class="item">
-      <strong>Programming</strong>
-      Mempelajari logika pemrograman, struktur program, bahasa
-      pemrograman, interpreter, runtime, dan pengembangan perangkat lunak.
-    </div>
-    <div class="item">
-      <strong>Computer Networking</strong>
-      Mempelajari dasar jaringan, TCP/IP, routing, switching,
-      konfigurasi jaringan, dan troubleshooting.
-    </div>
-    <div class="item">
-      <strong>Ethical Cybersecurity</strong>
-      Mempelajari keamanan aplikasi dan sistem melalui lingkungan
-      latihan yang dimiliki atau memiliki izin pengujian.
-    </div>
-    <div class="item">
-      <strong>Open Development</strong>
-      Membangun proyek, mengelola source code, menulis dokumentasi,
-      dan mencatat perubahan secara transparan.
-    </div>
-  </div>
-</section>
+banner: "HELLO FROM XEROS";
+say: "Hello, World!";
 
-<section class="panel" id="xeros">
-  <h2>XEROS Programming Language</h2>
-  <p class="muted">
-    XEROS adalah proyek bahasa pemrograman eksperimental yang saya
-    kembangkan. Source release publik yang terdokumentasi saat ini
-    adalah versi 0.3.2. Proyek ini menggunakan lexer C, runtime C++,
-    dan launcher CLI Go.
-  </p>
-  <p class="muted">
-    Pengembangan berikutnya mencakup penyempurnaan language core,
-    runtime, keamanan, standard library, dan pengalaman developer.
-    Fitur yang masih dalam pengembangan tidak dianggap sebagai
-    fitur rilis sampai implementasi dan verifikasinya selesai.
-  </p>
-  <div class="links">
-    <a class="link" href="https://github.com/startbird976-dotcom/xeros" target="_blank" rel="noopener noreferrer">
-      <span class="icon">GH</span><span><strong>Source Code</strong><small>Repository bahasa XEROS</small></span>
-    </a>
-    <a class="link" href="docs/">
-      <span class="icon">DOC</span><span><strong>Dokumentasi</strong><small>Panduan dan referensi XEROS</small></span>
-    </a>
-    <a class="link" href="https://github.com/startbird976-dotcom/xeros-apt" target="_blank" rel="noopener noreferrer">
-      <span class="icon">APT</span><span><strong>XEROS APT</strong><small>Repository paket Termux</small></span>
-    </a>
-    <a class="link" href="https://github.com/startbird976-dotcom/xeros/releases" target="_blank" rel="noopener noreferrer">
-      <span class="icon">REL</span><span><strong>Releases</strong><small>Versi dan catatan rilis</small></span>
-    </a>
-  </div>
-</section>
+let: $name = "Nathan";
+say: $name;</code></pre>
+<h3>Menjalankan program</h3><pre><code>xeros run hello.xrs</code></pre><p>Alternatif pemanggilan langsung:</p><pre><code>xeros hello.xrs</code></pre>
+<div class="info">Contoh menggunakan bentuk sintaks yang tercantum pada source release 0.3.2.</div></section>
+<section id="first-program"><h2>6. Understanding the First Program</h2>
+<h3>Deklarasi modul</h3><pre><code>@terminal;</code></pre><p>Mendeklarasikan modul terminal. Deklarasi modul menggunakan simbol <code>@</code> dan diakhiri titik koma.</p>
+<h3>Menampilkan banner</h3><pre><code>banner: "HELLO FROM XEROS";</code></pre><p>API <code>banner:</code> tersedia pada modul <code>@terminal</code>.</p>
+<h3>Output</h3><pre><code>say: "Hello, World!";</code></pre><p>Perintah <code>say:</code> digunakan untuk menampilkan nilai.</p>
+<h3>Variabel</h3><pre><code>let: $name = "Nathan";</code></pre><p><code>let:</code> digunakan untuk membuat variabel.</p></section>
+<section id="reference"><h2>7. Language Reference</h2><p>Bagian ini menjelaskan sintaks yang tercantum dalam source release publik 0.3.2.</p></section>
+<section id="modules"><h2>7.1 Module Declaration</h2><p>Modul bawaan dideklarasikan menggunakan format berikut:</p><pre><code>@math;
+@string;
+@terminal;</code></pre><p>Nama modul yang tidak termasuk daftar modul yang diizinkan akan ditolak oleh runtime.</p></section>
+<section id="variables"><h2>7.2 Variables</h2><h3>Membuat variabel</h3><pre><code>let: $name = "XEROS";
+let: $number = 40;</code></pre><h3>Mengubah nilai variabel</h3><pre><code>let: $number = 40;
+set: $number = $number + 2;
+say: $number;</code></pre><p><code>let:</code> membuat variabel baru. <code>set:</code> memperbarui variabel yang sudah ada.</p><div class="info">Variabel tidak dapat diubah menjadi tipe berbeda. Nama variabel duplikat ditolak.</div></section>
+<section id="output"><h2>7.3 Output</h2><p>Gunakan <code>say:</code> untuk menampilkan nilai.</p><pre><code>say: "Hello";
+say: 123;
+say: $name;</code></pre></section>
+<section id="arithmetic"><h2>7.4 Arithmetic Expressions</h2><div class="tablewrap"><table><tr><th>Operator</th><th>Operasi</th><th>Contoh</th></tr><tr><td><code>+</code></td><td>Penjumlahan</td><td><code>10 + 5</code></td></tr><tr><td><code>-</code></td><td>Pengurangan</td><td><code>20 - 3</code></td></tr><tr><td><code>*</code></td><td>Perkalian</td><td><code>4 * 5</code></td></tr><tr><td><code>/</code></td><td>Pembagian</td><td><code>20 / 4</code></td></tr><tr><td><code>()</code></td><td>Pengelompokan</td><td><code>(10 + 20) * 5</code></td></tr></table></div><pre><code>calc: 10 + 5;
+calc: 20 - 3;
+calc: 4 * 5;
+calc: 20 / 4;
+calc: (10 + 20) * 5;</code></pre><div class="info">Pembagian dengan nol ditolak oleh runtime.</div></section>
+<section id="strings"><h2>7.5 Strings and Escape Sequences</h2><p>String ditulis menggunakan tanda kutip ganda.</p><pre><code>let: $message = "Hello XEROS";
+say: $message;</code></pre><div class="tablewrap"><table><tr><th>Escape</th><th>Arti</th></tr><tr><td><code>\\</code></td><td>Backslash</td></tr><tr><td><code>\"</code></td><td>Tanda kutip</td></tr><tr><td><code>\n</code></td><td>Baris baru</td></tr><tr><td><code>\r</code></td><td>Carriage return</td></tr><tr><td><code>\t</code></td><td>Tab</td></tr></table></div></section>
+<section id="comments"><h2>7.6 Comments</h2><p>Gunakan <code>//</code> untuk komentar satu baris.</p><pre><code>// This is a comment
+say: "XEROS";</code></pre></section>
+<section id="stdlib"><h2>8. Standard Library</h2><p>Source release 0.3.2 mendokumentasikan modul inti berikut. Daftar ini bukan target 50 modul untuk roadmap versi berikutnya.</p><div class="tablewrap"><table><tr><th>Module</th><th>API</th><th>Fungsi</th></tr><tr><td><code>@core</code></td><td>Core module</td><td>Modul inti runtime.</td></tr><tr><td><code>@math</code></td><td>5 API</td><td>Operasi numerik.</td></tr><tr><td><code>@string</code></td><td>3 API</td><td>Operasi string.</td></tr><tr><td><code>@terminal</code></td><td>1 API</td><td>Output banner terminal.</td></tr></table></div></section>
+<section id="core"><h2>8.1 Core Module</h2><p><code>@core</code> merupakan nama modul inti yang tercantum dalam dokumentasi source release. API publik tambahan tidak diasumsikan tersedia.</p><pre><code>@core;</code></pre></section>
+<section id="math"><h2>8.2 Math Module</h2><pre><code>@math;</code></pre><div class="tablewrap"><table><tr><th>API</th><th>Fungsi</th><th>Contoh</th></tr><tr><td><code>sqrt:</code></td><td>Akar kuadrat</td><td><code>sqrt: 144;</code></td></tr><tr><td><code>abs:</code></td><td>Nilai absolut</td><td><code>abs: 0 - 20;</code></td></tr><tr><td><code>floor:</code></td><td>Pembulatan ke bawah</td><td><code>floor: 3.9;</code></td></tr><tr><td><code>ceil:</code></td><td>Pembulatan ke atas</td><td><code>ceil: 3.1;</code></td></tr><tr><td><code>round:</code></td><td>Pembulatan</td><td><code>round: 3.6;</code></td></tr></table></div><pre><code>@math;
 
-<section class="panel" id="community">
-  <h2>Komunitas dan Platform</h2>
-  <p class="muted">
-    Saya ingin membangun ruang untuk belajar, berdiskusi,
-    bertukar pengalaman, dan berkembang bersama dalam bidang teknologi.
-  </p>
-  <div class="links">
-    <a class="link" href="https://chat.whatsapp.com/EfLskhWuh5eClM7qoHMxJa" target="_blank" rel="noopener noreferrer">
-      <span class="icon">WA</span><span><strong>Komunitas WhatsApp</strong><small>Diskusi dan belajar bersama</small></span>
-    </a>
-    <a class="link" href="https://whatsapp.com/channel/0029Vb9u62M4o7qFIvsPQJ3G" target="_blank" rel="noopener noreferrer">
-      <span class="icon">CH</span><span><strong>Saluran WhatsApp</strong><small>Informasi dan pembaruan</small></span>
-    </a>
-    <a class="link" href="https://t.me/+BSorxQ7ypN5mZmI1" target="_blank" rel="noopener noreferrer">
-      <span class="icon">TG</span><span><strong>Telegram</strong><small>Komunitas dan diskusi</small></span>
-    </a>
-    <a class="link" href="https://www.tiktok.com/@nathan_1_6" target="_blank" rel="noopener noreferrer">
-      <span class="icon">TT</span><span><strong>TikTok</strong><small>Konten dan aktivitas</small></span>
-    </a>
-    <a class="link" href="https://github.com/startbird976-dotcom" target="_blank" rel="noopener noreferrer">
-      <span class="icon">GH</span><span><strong>GitHub</strong><small>Proyek dan source code</small></span>
-    </a>
-  </div>
-</section>
+sqrt: 144;
+abs: 0 - 20;
+floor: 3.9;
+ceil: 3.1;
+round: 3.6;</code></pre></section>
+<section id="string"><h2>8.3 String Module</h2><pre><code>@string;</code></pre><div class="tablewrap"><table><tr><th>API</th><th>Fungsi</th><th>Contoh</th></tr><tr><td><code>upper:</code></td><td>Huruf kapital</td><td><code>upper: "hello";</code></td></tr><tr><td><code>lower:</code></td><td>Huruf kecil</td><td><code>lower: "NETWORK";</code></td></tr><tr><td><code>len:</code></td><td>Panjang string</td><td><code>len: "XEROS";</code></td></tr></table></div><pre><code>@string;
 
-<section class="panel">
-  <h2>Transparansi Pengembangan</h2>
-  <p class="muted">
-    Saya bertanggung jawab atas visi proyek, keputusan desain,
-    arah pengembangan, dan persetujuan perubahan XEROS.
-    ChatGPT (OpenAI) berperan sebagai AI Technical Contributor
-    yang membantu analisis arsitektur, penyusunan implementasi,
-    investigasi bug, dan dokumentasi. Kontribusi AI tetap perlu
-    ditinjau dan diverifikasi sebelum dirilis.
-  </p>
-  <p><strong class="gradient">Built in the Open. Proven by Evidence.</strong></p>
-</section>
+upper: "hello";
+lower: "NETWORK";
+len: "XEROS";</code></pre><div class="info"><code>len:</code> mengukur panjang dalam byte UTF-8, bukan jumlah karakter Unicode.</div></section>
+<section id="terminal"><h2>8.4 Terminal Module</h2><p>Deklarasikan modul terminal:</p><pre><code>@terminal;
 
-<footer>
-  © 2026 Putra Bayu Pratama · Nathan / Lufis · Indonesia
-  <br>Website dan dokumentasi XEROS · Pembaruan konten: 11 Desember 2026
-</footer>
+banner: "XEROS / TOOLKIT";</code></pre></section>
+<section id="cli"><h2>9. CLI Reference</h2><div class="tablewrap"><table><tr><th>Command</th><th>Fungsi</th></tr><tr><td><code>xeros --help</code></td><td>Menampilkan bantuan CLI.</td></tr><tr><td><code>xeros --version</code></td><td>Menampilkan versi CLI.</td></tr><tr><td><code>xeros file.xrs</code></td><td>Menjalankan file XEROS.</td></tr><tr><td><code>xeros run file.xrs</code></td><td>Menjalankan file secara eksplisit.</td></tr><tr><td><code>xeros check file.xrs</code></td><td>Memeriksa file dengan mode check.</td></tr></table></div><pre><code>xeros --help
+xeros --version
+xeros hello.xrs
+xeros run hello.xrs
+xeros check hello.xrs</code></pre></section>
+<section id="check"><h2>9.1 Check Mode</h2><p>Mode <code>check</code> mem-parsing dan mengevaluasi subset bahasa yang tersedia sambil menekan output program.</p><pre><code>xeros check hello.xrs</code></pre><div class="info warning">Mode check bukan formal verifier dan tidak membuktikan bahwa program bebas bug atau kerentanan.</div></section>
+<section id="runtime"><h2>10. Runtime</h2><p>Runtime XEROS pada source release memproses subset bahasa yang benar-benar diimplementasikan. Runtime memiliki pembatasan ukuran input, token, variabel, string, dan validasi numerik.</p><p>Operasi numerik diperiksa terhadap hasil non-finite dan pembagian dengan nol. Nama modul juga dibatasi menggunakan allowlist.</p></section>
+<section id="security"><h2>11. Security Model</h2><ul><li>Nama modul menggunakan allowlist.</li><li>Modul yang tidak tersedia akan ditolak.</li><li>Source input memiliki batas ukuran.</li><li>Jumlah token dan variabel memiliki batas.</li><li>Ukuran string hasil decode memiliki batas.</li><li>Hasil numerik non-finite diperiksa.</li><li>Pembagian dengan nol ditolak.</li><li>Runtime tidak menyediakan API shell, proses, file, atau jaringan.</li></ul><div class="info warning"><b>Penting:</b> XEROS 0.3.2 bukan sandbox. Program berjalan menggunakan hak akses sistem operasi milik proses yang menjalankannya. Jangan menjalankan file <code>.xrs</code> dari sumber yang tidak dipercaya.</div><p>Pengujian dan compiler warning tidak membuktikan bahwa perangkat lunak bebas kerentanan. Source release ini tidak menyatakan telah menjalani audit keamanan independen.</p></section>
+<section id="limitations"><h2>12. Current Limitations</h2><p>Berikut kemampuan yang belum diimplementasikan pada source release 0.3.2.</p><div class="tablewrap"><table><tr><th>Fitur</th><th>Status</th></tr><tr><td>User-defined functions</td><td>Not implemented</td></tr><tr><td>Conditionals</td><td>Not implemented</td></tr><tr><td>Loops</td><td>Not implemented</td></tr><tr><td>Arrays</td><td>Not implemented</td></tr><tr><td>Structs / user-defined types</td><td>Not implemented</td></tr><tr><td>Static type checker</td><td>Not implemented</td></tr><tr><td>Bytecode compiler / VM</td><td>Not implemented</td></tr><tr><td>Package manager</td><td>Not implemented</td></tr><tr><td>FFI</td><td>Not implemented</td></tr><tr><td>File I/O and networking</td><td>Not implemented</td></tr><tr><td>Database and cryptographic APIs</td><td>Not implemented</td></tr><tr><td>JSON, concurrency, GUI</td><td>Not implemented</td></tr></table></div><p>Status dapat berubah pada rilis berikutnya setelah implementasi dan verifikasi selesai.</p></section>
+<section id="roadmap"><h2>13. Development Roadmap</h2><p>Roadmap bukan daftar fitur yang sudah dirilis.</p><div class="cards"><div class="card"><h3>01 — CLI & Developer Experience</h3><p>Perbaikan CLI, formatter, syntax highlighting, dan diagnostic errors.</p></div><div class="card"><h3>02 — Language Core</h3><p>Pengembangan lexer, parser, AST, analyzer, dan type checker.</p></div><div class="card"><h3>03 — Runtime Safety</h3><p>Penguatan validasi nilai, pengelolaan runtime, dan keamanan.</p></div><div class="card"><h3>04 — Standard Library</h3><p>Target minimal 50 modul dengan API dan implementasi nyata.</p></div><div class="card"><h3>05 — Execution Model</h3><p>Pengembangan arsitektur eksekusi dan optimasi runtime.</p></div><div class="card"><h3>06 — Documentation</h3><p>Dokumentasi API, changelog, contoh program, dan panduan kontribusi.</p></div></div><div class="info">Target standard library 50 modul merupakan rencana pengembangan 0.4.0. Modul hanya dinyatakan tersedia jika API dan implementasinya benar-benar ada serta diverifikasi.</div></section>
+<section id="contributing"><h2>14. Contribution</h2><p>Pengembangan XEROS dilakukan melalui repository source code. Perubahan sebaiknya memiliki tujuan yang jelas, dapat ditinjau, dan tidak mengklaim kemampuan yang belum tersedia.</p><pre><code>git clone https://github.com/startbird976-dotcom/xeros.git
+cd xeros</code></pre><ul><li>Periksa dokumentasi dan source code sebelum membuat perubahan.</li><li>Jelaskan perubahan yang dilakukan.</li><li>Jangan menganggap roadmap sebagai fitur yang sudah tersedia.</li><li>Catat perubahan yang memengaruhi sintaks atau runtime.</li><li>Verifikasi perubahan sebelum dimasukkan ke rilis publik.</li></ul></section>
+<section id="credits"><h2>15. Credits & Development Transparency</h2><div class="profile"><img src="https://files.catbox.moe/wx1s70.jpg" alt="Foto developer XEROS"><div><h3>Putra Bayu Pratama</h3><p>Founder & Lead Developer</p><p>Known as Nathan / Lufis</p><p><a href="https://github.com/startbird976-dotcom">GitHub Profile ↗</a></p></div></div><h3>AI Technical Contributor</h3><p>ChatGPT (OpenAI) berperan sebagai AI Technical Contributor yang membantu analisis teknis, penyusunan implementasi, investigasi bug, dan dokumentasi.</p><p>Kontribusi AI tetap perlu ditinjau dan diverifikasi. Keputusan desain, arah project, dan persetujuan perubahan berada pada maintainer manusia.</p></section>
+<section id="resources"><h2>16. Resources</h2><p>Gunakan tautan berikut untuk mengakses source code, rilis, repository paket, dan profil project.</p><div class="resources"><a href="https://github.com/startbird976-dotcom/xeros" target="_blank" rel="noopener"><strong>GitHub Source Code ↗</strong>Repository utama XEROS.</a><a href="https://github.com/startbird976-dotcom/xeros/releases" target="_blank" rel="noopener"><strong>Releases ↗</strong>Versi dan catatan rilis.</a><a href="https://github.com/startbird976-dotcom/xeros-apt" target="_blank" rel="noopener"><strong>APT Repository ↗</strong>Repository distribusi paket.</a><a href="https://startbird976-dotcom.github.io/xeros-apt/" target="_blank" rel="noopener"><strong>Developer Profile ↗</strong>Profil pengembang XEROS.</a></div></section>
+</div>
+<footer><strong>XEROS Programming Language</strong><p>Technical documentation for the XEROS project.</p><p><a href="https://github.com/startbird976-dotcom/xeros">Source Code</a><a href="https://github.com/startbird976-dotcom/xeros/releases">Releases</a><a href="https://github.com/startbird976-dotcom/xeros-apt">APT Repository</a></p><hr style="border:0;border-top:1px solid #444;margin:20px 0"><span>Built in the Open. Proven by Evidence. · © 2026 XEROS Project.</span></footer>
 </main>
+<script>
+const sidebar=document.getElementById("sidebar");
+document.getElementById("menu").addEventListener("click",()=>sidebar.classList.toggle("open"));
+document.querySelectorAll(".sidebar a").forEach(a=>a.addEventListener("click",()=>{sidebar.classList.remove("open");document.querySelectorAll(".sidebar a").forEach(x=>x.classList.remove("active"));a.classList.add("active")}));
+document.getElementById("search").addEventListener("input",e=>{const q=e.target.value.toLowerCase();document.querySelectorAll(".sidebar a").forEach(a=>a.style.display=a.textContent.toLowerCase().includes(q)?"block":"none");document.querySelectorAll(".group").forEach(g=>{let n=g.nextElementSibling,ok=false;while(n&&!n.classList.contains("group")){if(n.tagName==="A"&&n.style.display!=="none")ok=true;n=n.nextElementSibling}g.style.display=ok?"block":"none"})});
+document.querySelectorAll("pre").forEach(pre=>{const b=document.createElement("button");b.className="copy";b.textContent="Copy";b.onclick=async()=>{try{await navigator.clipboard.writeText(pre.querySelector("code").innerText);b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1200)}catch{b.textContent="Unavailable"}};pre.appendChild(b)});
+const links=[...document.querySelectorAll(".sidebar a")];const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("active",a.hash==="#"+e.target.id))}),{rootMargin:"-90px 0px -65% 0px"});document.querySelectorAll("main section[id],.hero[id]").forEach(s=>observer.observe(s));
+</script>
 </body>
 </html>
